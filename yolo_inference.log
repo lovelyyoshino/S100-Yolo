@@ -1,0 +1,15 @@
+2025-08-19 17:17:21,369 file: tool_utils.py func: tool_utils line No: 80 The log will be stored in /data/drobotics_s100/data/yolo-seg/yolo_inference.log
+2025-08-19 17:17:21,863 file: yolo_seg_simple.py func: yolo_seg_simple line No: 330 YOLO model initialized successfully with layout: NHWC
+2025-08-19 17:17:21,864 file: yolo_seg_simple.py func: yolo_seg_simple line No: 652 Processing image: imgs/bus.jpg
+2025-08-19 17:17:22,164 file: yolo_seg_simple.py func: yolo_seg_simple line No: 75 开始处理YOLO输出，原始形状: (1, 116, 8400)
+2025-08-19 17:17:22,168 file: yolo_seg_simple.py func: yolo_seg_simple line No: 219 开始绘制检测结果，模型: YOLO
+2025-08-19 17:17:22,168 file: yolo_seg_simple.py func: yolo_seg_simple line No: 220 输入图像形状: (1080, 810, 3)
+2025-08-19 17:17:22,168 file: yolo_seg_simple.py func: yolo_seg_simple line No: 221 检测结果数量: 5
+2025-08-19 17:17:22,169 file: yolo_seg_simple.py func: yolo_seg_simple line No: 241 检测1: 类别0, 置信度0.912, 坐标(50.813289642333984,352.93994140625,247.25181579589844,1026.5745849609375)
+2025-08-19 17:17:22,169 file: yolo_seg_simple.py func: yolo_seg_simple line No: 241 检测2: 类别5, 置信度0.879, 坐标(12.207904815673828,129.17771911621094,805.3717651367188,805.0381469726562)
+2025-08-19 17:17:22,169 file: yolo_seg_simple.py func: yolo_seg_simple line No: 241 检测3: 类别0, 置信度0.853, 坐标(667.5762329101562,339.8291320800781,809.0,989.54345703125)
+2025-08-19 17:17:22,169 file: yolo_seg_simple.py func: yolo_seg_simple line No: 241 检测4: 类别0, 置信度0.853, 坐标(224.22291564941406,360.1628112792969,343.9140930175781,967.2528686523438)
+2025-08-19 17:17:22,169 file: yolo_seg_simple.py func: yolo_seg_simple line No: 241 检测5: 类别0, 置信度0.721, 坐标(0.22362220287322998,556.0302124023438,76.63595581054688,984.5492553710938)
+2025-08-19 17:17:22,170 file: yolo_seg_simple.py func: yolo_seg_simple line No: 282 绘制完成，共绘制5个检测框
+2025-08-19 17:17:22,185 file: yolo_seg_simple.py func: yolo_seg_simple line No: 565 Result image saved to: output.jpg
+2025-08-19 17:17:22,186 file: yolo_seg_simple.py func: yolo_seg_simple line No: 676 Detection completed successfully
